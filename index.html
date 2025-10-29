@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MotoCross con Buscador y Contacto</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1> MotoCross </h1>
+
+    <!-- Botones de filtro -->
+    <div class="filters">
+      <button class="filter-btn" data-filter="todas">Todas</button>
+      <button class="filter-btn" data-filter="motocross">Motocross</button>
+      <button class="filter-btn" data-filter="enduro">Enduro</button>
+      <button class="filter-btn" data-filter="trial">Trial</button>
+    </div>
+
+    <!-- Buscador de motos -->
+    <div class="search">
+      <input type="text" id="buscar" placeholder="Buscar moto por nombre...">
+      <button id="btnBuscar">Buscar</button>
+    </div>
+  </header>
+
+  <main id="motos-container">
+    <!-- Las motos aparecerán aquí -->
+  </main>
+
+  <!-- Formulario de contacto -->
+  <section class="contacto">
+    <h2>Enviar mensaje al propietario</h2>
+    <form id="form-contacto">
+      <input type="text" id="nombre" placeholder="Tu nombre" required>
+      <input type="email" id="email" placeholder="Tu correo" required>
+      <textarea id="mensaje" placeholder="Tu mensaje" required></textarea>
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
